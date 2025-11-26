@@ -1,6 +1,6 @@
-# Audio Transcript Analysis Project: Codename: Jungle Welcome Transmission
+# Audio Transcript Analysis Project: 
 
-This repository houses the initial textual transcripts derived from two short audio recordings. The project's primary goal is to facilitate **preliminary analysis** of the linguistic content. Due to concerns with deepfakes, the audio files will not be shared. 
+Codename: Jungle Welcome Transmission, this repository houses the initial textual transcripts derived from two short audio recordings. The project's primary goal is to facilitate **preliminary analysis** of the linguistic content. Due to concerns with deepfakes, the audio files will not be shared. 
 
 ### Source Data
 
