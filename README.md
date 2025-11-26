@@ -14,7 +14,7 @@ The following transcripts represent the content of the two source audio files:
 
 ### Current Scope (Linguistic Analysis)
 
-Based solely on the textual data currently available, the analysis is limited to linguistic features: both recordings contain common English greetings ("Hello") with **notebooklm**
+Based solely on the textual data currently available, the analysis is limited to linguistic features: both recordings contain common English greetings ("Hello").
 
 ### Current State
 
