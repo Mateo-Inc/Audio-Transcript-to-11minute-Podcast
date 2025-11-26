@@ -21,3 +21,5 @@ Based solely on the textual data currently available, the analysis is limited to
 An interesting podcast which is hilarous at points and makes sense in general.  Its worth the **laugh**. 
 
 Key points @ 1:30 and 3:30. If you don't have the 12 mins.
+
+[Identity_Versus_Context_In_Quick_Communication.mp3](https://github.com/user-attachments/files/23776205/Identity_Versus_Context_In_Quick_Communication.mp3)
